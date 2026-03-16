@@ -1,26 +1,59 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --background: #f4f7fe;
+  --sidebar: #ffffff;
+  --foreground: #2b3674;
+  --card: #ffffff;
+  --primary: #4318ff;
+  --secondary: #a3aed0;
+  --border: #e0e5f2;
+  
+  /* Task Card Colors */
+  --task-blue-bg: #e0f2fe;
+  --task-blue-tag: #0284c7;
+  --task-purple-bg: #f3e8ff;
+  --task-purple-tag: #9333ea;
+  --task-orange-bg: #ffedd5;
+  --task-orange-tag: #f97316;
+  --task-pink-bg: #fce7f3;
+  --task-pink-tag: #db2777;
+  --task-green-bg: #dcfce7;
+  --task-green-tag: #16a34a;
+
+  --radius: 1.25rem;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-sidebar: var(--sidebar);
+  --color-card: var(--card);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-border: var(--border);
+  
+  --color-task-blue-bg: var(--task-blue-bg);
+  --color-task-purple-bg: var(--task-purple-bg);
+  --color-task-orange-bg: var(--task-orange-bg);
+  --color-task-pink-bg: var(--task-pink-bg);
+  --color-task-green-bg: var(--task-green-bg);
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background) !important;
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+}
+
+.shadow-dashboard {
+  box-shadow: 14px 17px 40px 4px rgba(112, 144, 176, 0.08);
+}
+
+.sidebar-item-active {
+  background-color: #f4f7fe;
+  color: var(--primary);
+  border-right: 4px solid var(--primary);
 }
